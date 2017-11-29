@@ -1,11 +1,15 @@
 # Welcome to the YapPython wiki!
 
-## solution：
-### --YapPythonDLL Project
-### --ReadNiiFile
-### --YapPythonTest
-### --YapPythonUnitTest
+### solution：
 
-Dependencies:
+--YapPythonDLL 
+
+--ReadNiiFile
+
+--YapPythonTest
+
+--YapPythonUnitTest
+
+### Dependencies:
 
 [Zlib](zlib)
